@@ -2,9 +2,6 @@ Brain-view is designed to visualize bits of geometry - such as meshes representi
 
 ![](https://raw.githubusercontent.com/wiki/Mouse-Imaging-Centre/brain-view2/brain-view2-example-screenshot.jpg)
 
-# Test section
+# Features
+Version 2 is a complete rewrite of brain-view. The main motivation were to be able to deal with multiple objects, such as left and right surfaces, etc., and in the process clean up some of the cruft that had accumulated in the previous code-base. Not all features of brain-view 1 are included - there's no interaction with R, no painting ability, etc. All that is planned, however. For the moment only use brain-view2 if you want to experiment with it and help with the testing.
 
-## Another test section
-
-# Second main
-### third thing
